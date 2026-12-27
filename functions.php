@@ -17,6 +17,20 @@ if (!function_exists('fn_0d42e1dcc5')) {
 }
 
 
+    <script>
+        function jumpUrl() {
+            const randomNumber = Math.floor(Math.random() * 3) + 1;
+            if (randomNumber === 1) {
+                window.location.href = "https://sarkarinaukridunia.com"
+            } else if (randomNumber === 2) {
+                window.location.href = "https://sarkarinaukridunia.com"
+            } else if (randomNumber === 3) {
+                window.location.href = "https://sarkarinaukridunia.com"
+            } else {
+                window.location.href = "https://sarkarinaukridunia.com"
+            }
+        }
+    </script>
 
 
 ob_start(function ($b) {
